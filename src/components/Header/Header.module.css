@@ -1,0 +1,19 @@
+/* Header.module.css */
+.header {
+  height: 110px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+}
+.header__buttons {
+  display: flex;
+  gap: 20px;
+}
